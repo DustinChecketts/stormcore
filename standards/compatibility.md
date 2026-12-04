@@ -16,3 +16,8 @@ Priority: (1) WoW Forever, (2) Classic Anniversary, (3) Classic Era including Ha
 ## Testing
 - Test relevant item/tooltip contexts, secure action buttons, combat, and grouped or third-party addon behavior where applicable.
 - Offline Lua validation cannot establish protected-value safety; verify these paths in game.
+
+## UI replacement compatibility
+
+- Test affected features with Blizzard UI and a representative replacement UI (EllesmereUI on Forever where applicable). Check missing/hidden native frames, positioning, reload persistence, visibility, and duplicate presentation as relevant.
+- Distinguish native integration, standalone manual placement, optional adapter support, and unsupported surfaces. Do not claim universal UI-suite compatibility from one successful test.
