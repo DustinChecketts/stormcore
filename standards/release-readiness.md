@@ -48,3 +48,8 @@ The checklist is a decision aid, not a requirement for 100% test coverage.
 - User-reported issues are a normal part of the feedback loop. Triage and reproduce reports, fix on a branch, and add an automated or focused manual regression case when feasible.
 - Reliability goals such as 'works for 98% of users' are aspirations, not measured claims without supporting telemetry.
 - Do not weaken formatting, static analysis, syntax, packaging, or release-integrity requirements merely because manual coverage is incomplete.
+
+## UI independence review
+
+- [ ] Where applicable, verify standalone displays remain usable with native frames hidden or replaced; check manual placement, lock/reset and persistence.
+- [ ] For native-surface integrations, verify graceful behavior when the surface is unavailable or replaced. Record tested UI suites and limitations; avoid claiming untested compatibility.
