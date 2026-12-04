@@ -16,6 +16,8 @@ Shared guidance, not a runtime dependency. Each addon should have a short local 
 - Replacing a Blizzard global function requires a documented reason, scope, and regression plan; prefer secure hooks where feasible.
 - For integrations with other addons, preserve their existing presentation and test with the integration enabled and disabled.
 
+- Prefer UI-independent data and logic. Use native frames as optional presentation or placement hints where practical; provide a lightweight fallback for standalone displays when native frames are replaced. Do not force hidden Blizzard frames to show or require a particular UI replacement. Test native and replacement UI paths where relevant.
+
 ## Quality and releases
 - Check Lua 5.1 syntax and TOC references; supplement offline checks with in-game testing.
 - Review TOC version, changelog, README, and supported-client claims for consistency before release.
